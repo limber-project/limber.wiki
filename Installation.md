@@ -18,6 +18,9 @@ cd limber
 # Install required packages
 poetry shell
 poetry install
+
+# Run web server
+uvicorn limber.main:app
 ```
 
 > If you receive an error installing psycopg2 with the message 'ld: library not found for -lssl', view the following [stack overflow discussion](https://stackoverflow.com/questions/26288042/error-installing-psycopg2-library-not-found-for-lssl) to find out how to add openssl to your environment for compiling psycopg2.
